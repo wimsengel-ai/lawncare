@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GreenCut Lawn Care</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f8f4;
+  color: #333;
+}
+header {
+  background: #1f7a1f;
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+}
+header h1 {
+  font-size: 2.7rem;
+  margin-bottom: 10px;
+}
+header p {
+  font-size: 1.2rem;
+}
+section {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+h2 {
+  color: #1f7a1f;
+  margin-bottom: 15px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 20px;
+}
+button {
+  background: #1f7a1f;
+  color: white;
+  border: none;
+  padding: 14px;
+  width: 100%;
+  font-size: 1.1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:hover {
+  background: #166016;
+}
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  margin-bottom: 18px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #e0e0e0;
+  font-size: 0.9rem;
+}
+.cta {
+  text-align: center;
+  background: #1f7a1f;
+  color: white;
+  padding: 40px 20px;
+}
+.cta a {
+  background: white;
+  color: #1f7a1f;
+  padding: 14px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>GreenCut Lawn Care</h1>
+  <p>Fast • Reliable • Affordable Lawn Mowing</p>
+</header>
+
+<section>
+  <div class="card">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div>
+        <h3>✔ Lawn Mowing</h3>
+        <p>Clean, even cuts every visit.</p>
+      </div>
+      <div>
+        <h3>✔ Edge Trimming</h3>
+        <p>Sharp lines along driveways and sidewalks.</p>
+      </div>
+      <div>
+        <h3>✔ Blowing & Cleanup</h3>
+        <p>Grass clippings cleared for a perfect finish.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Pricing</h2>
+    <p>Small Yard — $30</p>
+    <p>Medium Yard — $40</p>
+    <p>Large Yard — $50</p>
+    <p><strong>Weekly service discounts available</strong></p>
+  </div>
+
+  <div class="card">
+    <h2>Request a Free Quote</h2>
+
+    <!-- FORM -->
+    <!-- Replace YOUR_FORM_ID with Formspree ID OR change action to mailto -->
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+
+      <label>Full Name</label>
+      <input type="text" name="name" required>
+
+      <label>Phone Number</label>
+      <input type="tel" name="phone" required>
+
+      <label>Email</label>
+      <input type="email" name="email">
+
+      <label>Street Address</label>
+      <input type="text" name="address" required>
+
+      <label>City</label>
+      <input type="text" name="city" required>
+
+      <label>Yard Size</label>
+      <select name="yard_size" required>
+        <option value="">Select one</option>
+        <option>Small</option>
+        <option>Medium</option>
+        <option>Large</option>
+      </select>
+
+      <label>Notes (gates, pets, schedule, etc.)</label>
+      <textarea name="notes" rows="4"></textarea>
+
+      <button type="submit">Get My Free Quote</button>
+    </form>
+  </div>
+</section>
+
+<div class="cta">
+  <h2>Need Faster Service?</h2>
+  <p>Text or call us directly</p>
+  <a href="tel:1234567890">📞 123-456-7890</a>
+</div>
+
+<footer>
+  © 2026 GreenCut Lawn Care • Local • Reliable • Affordable
+</footer>
+
+</body>
+</html>
